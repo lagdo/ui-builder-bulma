@@ -11,7 +11,7 @@ class CardHeaderComponent extends BaseComponent
     /**
      * @var string
      */
-    protected string $tagName = 'p';
+    protected string $tagName = 'div';
 
     /**
      * @return void
